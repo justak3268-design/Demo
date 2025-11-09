@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>For My Love 💖</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Background video -->
+  <video autoplay muted loop playsinline id="backgroundVideo">
+    <source src="https://cdn.pixabay.com/video/2022/02/09/107257-678130120_tiny.mp4" type="video/mp4">
+  </video>
+
+  <div class="overlay"></div>
+
+  <div class="container">
+    <!-- Step 1 -->
+    <div id="step1" class="step">
+      <h2>💞 Welcome, my love 💞</h2>
+      <p>Enter the first secret to continue 💌</p>
+      <input type="password" id="sitePassword" placeholder="Enter first password">
+      <button onclick="checkSitePassword()">Next ➜</button>
+      <p class="error" id="siteError"></p>
+    </div>
+
+    <!-- Step 2 -->
+    <div id="step2" class="step hidden">
+      <h2>🌸 Almost there 🌸</h2>
+      <p>Now the second secret 💖</p>
+      <input type="password" id="galleryPassword" placeholder="Enter second password">
+      <button onclick="checkGalleryPassword()">Unlock 💫</button>
+      <p class="error" id="galleryError"></p>
+    </div>
+
+    <!-- Gallery -->
+    <div id="gallery" class="hidden">
+      <div class="inner-box">
+        <video id="mainVideo" autoplay loop muted playsinline>
+          <source src="https://cdn.pixabay.com/video/2025/09/04/301635_large.mp4" type="video/mp4">
+        </video>
+        <p class="message">💖 Our memories, only for you 💖</p>
+        <a href="https://drive.google.com/drive/folders/1dLXv69P5ns9L0kQaTu2r06LuD3HPwdbB?usp=sharing" 
+           target="_blank" 
+           class="drive-btn">💌 Open Our Private Folder 💌</a>
+        <button class="logout-btn" onclick="logout()">🔒 Logout</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

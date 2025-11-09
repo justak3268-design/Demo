@@ -1,0 +1,173 @@
+/* Basic setup */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  height: 100vh;
+  width: 100%;
+  overflow: hidden;
+  color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Background video */
+#backgroundVideo {
+  position: fixed;
+  right: 0;
+  bottom: 0;
+  min-width: 100%;
+  min-height: 100%;
+  object-fit: cover;
+  z-index: -1;
+}
+
+/* Dark overlay for readability */
+.overlay {
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: rgba(0,0,0,0.35);
+  z-index: 0;
+}
+
+/* Center container */
+.container {
+  position: relative;
+  z-index: 1;
+  text-align: center;
+  width: 90%;
+  max-width: 400px;
+}
+
+/* Step boxes */
+.step {
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255,255,255,0.2);
+  border-radius: 18px;
+  padding: 25px 20px;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+  animation: fadeIn 0.8s ease;
+}
+
+.hidden { display: none; }
+
+h2 {
+  font-weight: 600;
+  margin-bottom: 15px;
+  color: #ffb6c1;
+}
+
+p {
+  margin-bottom: 10px;
+  font-size: 15px;
+}
+
+input {
+  width: 80%;
+  padding: 10px;
+  border-radius: 12px;
+  border: none;
+  outline: none;
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+button {
+  background: linear-gradient(90deg, #f48fb1, #ec407a);
+  border: none;
+  color: white;
+  padding: 10px 25px;
+  border-radius: 25px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 4px 15px rgba(255, 182, 193, 0.4);
+}
+
+.error {
+  color: #ffb3b3;
+  margin-top: 8px;
+  font-size: 13px;
+}
+
+/* Gallery */
+.inner-box {
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 20px;
+  padding: 15px;
+  box-shadow: 0 0 30px rgba(255, 182, 193, 0.4);
+  animation: fadeIn 0.8s ease;
+}
+
+.inner-box video {
+  width: 90%;
+  max-width: 300px;
+  border-radius: 18px;
+  margin-bottom: 15px;
+}
+
+.message {
+  color: #ffd6e7;
+  font-size: 16px;
+  margin-bottom: 10px;
+}
+
+.drive-btn {
+  display: inline-block;
+  margin-top: 8px;
+  background: linear-gradient(90deg, #ffb6c1, #ec407a);
+  color: white;
+  text-decoration: none;
+  padding: 10px 22px;
+  border-radius: 25px;
+  font-weight: 500;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.drive-btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 4px 15px rgba(255, 182, 193, 0.4);
+}
+
+.logout-btn {
+  display: block;
+  margin: 15px auto 0;
+  background: rgba(255,192,203,0.9);
+  color: #fff;
+  font-weight: 600;
+  border: none;
+  border-radius: 22px;
+  padding: 8px 18px;
+  cursor: pointer;
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from { opacity: 0; transform: scale(0.95); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .inner-box video {
+    width: 85%;
+  }
+
+  h2 {
+    font-size: 18px;
+  }
+
+  button, .drive-btn {
+    font-size: 14px;
+    padding: 8px 18px;
+  }
+}
